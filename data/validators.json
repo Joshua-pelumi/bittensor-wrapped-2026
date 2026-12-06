@@ -1,0 +1,25 @@
+{
+  "asOf": "2026-12-06",
+  "byStake": [
+    {"name":"tao.bot","take":0,"nominators":38580,"share":15.40},
+    {"name":"Yuma, a DCG Company","take":9,"nominators":8785,"share":8.17},
+    {"name":"TAO.com","take":9,"nominators":28701,"share":7.93},
+    {"name":"Taostats","take":9,"nominators":59867,"share":7.47},
+    {"name":"Kraken","take":18,"nominators":5327,"share":6.06},
+    {"name":"Arbos","take":0,"nominators":1214,"share":5.69},
+    {"name":"Owner51","take":18,"nominators":34,"share":3.49},
+    {"name":"Datura","take":0.1,"nominators":6436,"share":2.89}
+  ],
+  "yieldNote": "Top 7d yields sit on SN132, registered 2 Dec: a new-pool artefact, so not featured.",
+  "miners": [
+    {"netuid":51,"uid":47,"taoPerDay":251.3},
+    {"netuid":120,"uid":233,"taoPerDay":103.6},
+    {"netuid":4,"uid":156,"taoPerDay":103.4},
+    {"netuid":8,"uid":117,"taoPerDay":100.7},
+    {"netuid":4,"uid":32,"taoPerDay":48.17},
+    {"netuid":64,"uid":21,"taoPerDay":36.86},
+    {"netuid":51,"uid":210,"taoPerDay":29.99},
+    {"netuid":8,"uid":18,"taoPerDay":24.36}
+  ],
+  "minersNote": "Last-epoch pay, a snapshot. Consistency (share of epochs paid) needs epoch history and comes after the worker starts collecting it."
+}

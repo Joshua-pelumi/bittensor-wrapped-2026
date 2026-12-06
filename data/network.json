@@ -1,0 +1,26 @@
+{
+  "asOf": "2026-12-06",
+  "source": "Taostats via chain tools",
+  "note": "No start-of-2026 snapshot exists in our tools; the year-ago comparison is TAO price only. Future refreshes append dated snapshots.",
+  "numbers": {
+    "subnets": 135,
+    "subnetLimit": 160,
+    "taoIssued": 11800110,
+    "taoStaked": 7489447,
+    "stakedPct": 63.5,
+    "accounts": 637776,
+    "emissionPerDay": 3600,
+    "taoPriceUsd": 148.8,
+    "taoPriceYearAgoUsd": 275.8,
+    "taoPriceChangePct": -46
+  },
+  "snapshots": [
+    {"date": "2026-12-06", "subnets": 135, "taoStaked": 7489447, "accounts": 637776, "taoPriceUsd": 148.8}
+  ],
+  "topByMarketCap": [
+    {"netuid": 51, "name": "lium.io", "capTao": 559873},
+    {"netuid": 64, "name": "Chutes", "capTao": 384298},
+    {"netuid": 4, "name": "Targon", "capTao": 315568}
+  ],
+  "flags": ["SN35 TTedu is an emission outlier and is excluded from rankings."]
+}
